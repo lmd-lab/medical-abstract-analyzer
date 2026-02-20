@@ -45,9 +45,11 @@ __LLM API usage may incur costs depending on provider and number of abstracts.__
 ```
 
 3. Create a `.env` file:
+```text
     OPENAI_API_KEY=your_openai_key_here   # optional
     MISTRAL_API_KEY=your_mistral_key_here
     ENTREZ_EMAIL=your_email@example.com
+```
 
 ## Usage
 ```bash
