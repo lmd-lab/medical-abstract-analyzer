@@ -11,6 +11,14 @@ __LLM API usage may incur costs depending on provider and number of abstracts.__
 - Customize the analysis prompt and PubMed query interactively
 - Export structured results to `.xlsx`
 
+## Prerequisites
+
+- Python 3.10+
+- At least one LLM API key:
+  - [Mistral AI](https://console.mistral.ai/) (recommended, free tier available)
+  - [OpenAI](https://platform.openai.com/)
+- NCBI Entrez email (free, just requires a valid email address – [NCBI](https://www.ncbi.nlm.nih.gov/))
+
 ## File Structure
 ```text
 ├── data/                  
