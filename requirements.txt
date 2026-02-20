@@ -1,0 +1,7 @@
+biopython
+openai
+pandas
+openpyxl
+python-dotenv
+tqdm
+numpy

@@ -1,0 +1,15 @@
+Extract the following fields from the abstract.
+Return ONLY valid JSON. Do not include explanations or markdown.
+
+Use exactly this structure:
+
+{
+  "study_type": "",
+  "population": "",
+  "intervention": "",
+  "main_findings": ""
+}
+
+Ensure that missing values are returned as empty strings.
+
+Abstract:
